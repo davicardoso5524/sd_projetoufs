@@ -1,0 +1,32 @@
+# ===== .NET / C# =====
+backend/bin/
+backend/obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.dll
+*.exe
+*.pdb
+
+# ===== Node.js / Electron =====
+frontend/auction-client/node_modules/
+frontend/auction-client/dist/
+frontend/auction-client/out/
+frontend/auction-client/.vite/
+
+# ===== IDEs =====
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===== OS =====
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ===== Misc =====
+*.log
+*.env
